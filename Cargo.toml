@@ -3,3 +3,5 @@ name = "gradowner"
 version = "0.1.0"
 edition = "2024"
 
+[dependencies]
+topo_sort = "0.4"
